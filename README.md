@@ -49,6 +49,7 @@ A collection of resources and projects for the [Web Audio API](https://www.w3.or
 ### General
 - [AudioMass](https://audiomass.co/) - An online waveform editor.
 - [AudioNodes](https://audionodes.com) - A modular digital audio workstation.
+- [Audio Visualizer Online](https://audiovisualizeronline.com/) - Client-side Web Audio API, WebGL2, and WebCodecs audio visualizer studio with 32 styles, real-time spectrum/pitch analysis, and local MP4/RGBA MOV/SVG export.
 - [Csound IDE](https://ide.csound.com/) - Csound IDE on the web.
 - [BassoonTracker](https://github.com/steffest/BassoonTracker) - Browser-based old-school Amiga Music Tracker in plain old JavaScript.
 - [Cascade](https://raphaelbastide.com/cascade/) - A live coding environment, running in browser. "Parasitizing" CSS to play MIDI signals.

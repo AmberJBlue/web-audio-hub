@@ -53,6 +53,7 @@ A collection of resources and projects for the [Web Audio API](https://www.w3.or
 - [BassoonTracker](https://github.com/steffest/BassoonTracker) - Browser-based old-school Amiga Music Tracker in plain old JavaScript.
 - [Cascade](https://raphaelbastide.com/cascade/) - A live coding environment, running in browser. "Parasitizing" CSS to play MIDI signals.
 - [CBM 8032 av](https://roberthenke.com/concerts/cbm8032av.html) - Exploration of graphics and sound, using computers from the early 1980's.
+- [Chroma Audio A/B Listening Matrix](https://haidood.github.io/chroma-release/tools/ab-matrix/) - Interactive 7-genre Web Audio A/B listening console with a real-time 48-bar FFT spectrum analyzer, L/R stereo correlation metering, and instant dry-to-wet switching.
 - [Chrome music lab](https://musiclab.chromeexperiments.com/) - Making learning music more accessible through fun, hands-on experiments.
 - [Cloud Piano](https://cloudpiano.io/) - Join or start a room and are connected to the other players using Web RTC
 - [DearDiary.ai](https://magenta.tensorflow.org/dear-diary) - Type some words—thoughts, feelings, poems, goals, stories, a to-do list—and you’ve created an original song. Music is generated between 'sad' and 'happy' melodies based on the sentiment of your writing.
